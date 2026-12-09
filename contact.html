@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>给我留言 | 江宇恒的个人主页</title>
+    <meta name="description" content="欢迎给我留言，说说你的想法。">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-bar">
+            <div class="logo">江宇恒<span>的角落</span></div>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="hobby.html">我的爱好</a></li>
+                    <li><a href="notes.html">学习笔记</a></li>
+                    <li><a href="contact.html" class="active">给我留言</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>给我留言</h2>
+                    <p>看到就会回复，也欢迎交流做网页的经验</p>
+                </div>
+
+                <!-- 联系方式 -->
+                <ul class="contact-list">
+                    <li>
+                        <strong>所在城市</strong>
+                        湖北 · 武汉
+                    </li>
+                    <li>
+                        <strong>常出没的地方</strong>
+                        图书馆三楼靠窗位置
+                    </li>
+                    <li>
+                        <strong>专业</strong>
+                        计算机科学与技术学院 · 计算机类
+                    </li>
+                </ul>
+
+                <!-- 留言表单 -->
+                <div class="form-box">
+                    <form id="messageForm" action="#" method="post">
+                        <div class="form-row">
+                            <label for="name">你的称呼</label>
+                            <input type="text" id="name" name="name" placeholder="怎么称呼你？" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="email">邮箱（选填）</label>
+                            <input type="email" id="email" name="email" placeholder="方便回复你">
+                        </div>
+
+                        <div class="form-row">
+                            <label for="content">想说的话</label>
+                            <textarea id="content" name="content" placeholder="随便聊聊，看到都会回～" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">提交留言</button>
+                        <p class="form-tip" id="formTip">留言已提交，谢谢你的到访！</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 江宇恒 · 计算机基础课程设计作品</p>
+        </div>
+    </footer>
+
+    <!-- 表单交互：静态页面无后端，仅做前端提示演示 -->
+    <script>
+        document.getElementById('messageForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var tip = document.getElementById('formTip');
+            tip.style.display = 'block';
+            this.reset();
+            setTimeout(function () {
+                tip.style.display = 'none';
+            }, 4000);
+        });
+    </script>
+
+</body>
+</html>
