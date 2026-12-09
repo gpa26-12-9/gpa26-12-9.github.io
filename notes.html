@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习笔记 | 江宇恒的个人主页</title>
+    <meta name="description" content="微积分、C 语言与计算机基础：这学期在学什么，以及我的复习方法。">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-bar">
+            <div class="logo">江宇恒<span>的角落</span></div>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="hobby.html">我的爱好</a></li>
+                    <li><a href="notes.html" class="active">学习笔记</a></li>
+                    <li><a href="contact.html">给我留言</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== 这学期在学的课 ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>学习笔记</h2>
+                    <p>课听懂了不算会，能合上书自己写一遍才算</p>
+                </div>
+
+                <div class="card-grid fade-up">
+                    <article class="card">
+                        <h3>微积分</h3>
+                        <p>极限、导数、不定积分一块块往上叠。每节课的例题我都抄进笔记本，
+                            隔两天再不看答案重做一次，做不出来的就用红笔圈起来。</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>C 语言程序设计</h3>
+                        <p>从 <code>printf</code> 一路写到数组和指针。指针是我这学期卡得最久的地方，
+                            画了满页的内存示意图，才慢慢弄清楚它到底指到哪儿。</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>计算机基础</h3>
+                        <p>HTML 和 CSS 从零学起，标签、选择器、盒模型一个个啃下来。
+                            你现在看到的这五个页面，就是这门课一路练出来的结果。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 代码节选 ===== -->
+        <section class="section" style="background:#ffffff; border-top:1px solid #e7e2d8; border-bottom:1px solid #e7e2d8;">
+            <div class="container" style="max-width:820px;">
+                <div class="section-head">
+                    <h2>一段自己写的小程序</h2>
+                    <p>C 语言作业：求五门课的平均分，数组和循环都用上了</p>
+                </div>
+
+                <pre class="code-box"><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int score[5] = {82, 91, 76, 88, 95};
+    int sum = 0;
+    int i;
+
+    for (i = 0; i &lt; 5; i++) {
+        sum += score[i];              /* 累加每一门课 */
+    }
+
+    printf("总分：%d\n", sum);
+    printf("平均分：%.1f\n", sum / 5.0);
+
+    return 0;
+}</code></pre>
+
+                <p class="code-tip">
+                    写的时候踩过一个坑：把 <code>sum / 5</code> 直接写成了整数除法，
+                    结果小数部分被直接砍掉。改成 <code>5.0</code> 之后才输出正确的小数。
+                    这类错误编译器不会报，只能自己盯着结果看。
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 复习节奏 ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>我的复习节奏</h2>
+                    <p>不靠考前突击，靠三个固定的时间点</p>
+                </div>
+
+                <ul class="timeline">
+                    <li>
+                        <h4>当天 · 十分钟整理</h4>
+                        <span>下课后把板书和课件整理成自己的话，没听懂的地方当场标个问号，晚上查资料补上。</span>
+                    </li>
+                    <li>
+                        <h4>周末 · 一门课重做</h4>
+                        <span>挑一门当周内容最多的课，把例题盖住答案重写一遍，卡住的题抄进错题本。</span>
+                    </li>
+                    <li>
+                        <h4>考前 · 只看错题</h4>
+                        <span>不再从头翻书，只翻错题本和笔记里圈红的地方，把时间花在真正薄弱的环节上。</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 江宇恒 · 计算机基础课程设计作品</p>
+        </div>
+    </footer>
+
+</body>
+</html>
